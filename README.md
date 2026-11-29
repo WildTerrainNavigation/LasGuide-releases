@@ -12,9 +12,9 @@ LasGuide is a free desktop app for Karttapullautin (pullauta), the tool that tur
 
 This repository only hosts the ready-to-run downloads. Get them from the [Releases](../../releases/latest) page.
 
-**Current version: [v1.5.9](../../releases/tag/v1.5.9)** (released 2026-11-29).
+**Current version: [v1.6.0](../../releases/tag/v1.6.0)** (released 2026-11-29).
 
-**What's new in 1.5.9:** A redesigned analysis panel: Vegetation and Stream courses come first, everything else sits under More layers, and the Preview square is gone (tuning shows in Compare). Undo, Redo and Export as template stay pinned at the top. Each change says Applied ✓ saved for Make map, and Saved to map ✓ only once Make map has rewritten the map file; a failure offers Add a LiDAR file… or Run again. Map type includes Sprint 1:3000 (ISSprOM). Streams under 20 m from their head are left out. Reopening a project restores its own finished analysis, never a run of another area. Compare headers no longer cut words. Full list in the [release notes](../../releases/tag/v1.5.9).
+**What's new in 1.6.0:** Each project gets its own folder: map files at the top, LiDAR and working files in las/, work/ and logs/. A rerun skips outputs that are still valid and reuses the same folder; opening an older project leaves its files where they are. Find LiDAR in England uses the current Defra catalogue, and Castilla y León (Spain) can auto-download PNOA tiles. Dense clouds are streamed so a 1 km IGN HD tile no longer peaks at several gigabytes of RAM just to draw the analysis (measured 2.90 GB to 0.30 GB on a 37.6 million-point sibling tile). Dark theme ticks stay readable when disabled, Export uses the on-state green, and Compare keeps Exit Compare off the dropdowns at a narrow width. Boulder detection is not in this release. Full list in the [release notes](../../releases/tag/v1.6.0).
 
 | Your computer | Download |
 |---|---|
