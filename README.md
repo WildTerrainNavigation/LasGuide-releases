@@ -30,7 +30,7 @@ This repository only hosts the ready-to-run downloads. Get them from the [Releas
 
 - **Find LiDAR:** draw your area on the map and the app lists the LiDAR that covers it: USGS in the US, NRCan in Canada and LidarBC in British Columbia. Where it can (⚡), it downloads only your area, fast. **Files › Download European LiDAR…** covers Finland and Sweden.
 - **Crop:** draw a box or a polygon, even before adding files, or use a park's outline plus a buffer. Only the points inside are used, and the map is blank outside your area and your data.
-- **Map type:** Forest 1:10000, Forest 1:7500 or Sprint 1:4000 (ISOM / ISSprOM).
+- **Map type:** Forest 1:10000 or Forest 1:7500 (ISOM), and Sprint 1:3000, 1:4000 or 1:5000 (ISSprOM).
 - **Lakes and ponds** are found in the LiDAR and shown in blue, with no contours on water.
 - **Old LiDAR** with no ground points marked still makes a map: the app asks first, then marks the ground itself.
 - **Files with no location:** type the place name once, and the app finds the coordinate system that puts the files there.
