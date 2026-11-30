@@ -12,9 +12,9 @@ LasGuide is a free desktop app for Karttapullautin (pullauta), the tool that tur
 
 This repository only hosts the ready-to-run downloads. Get them from the [Releases](../../releases/latest) page.
 
-**Current version: [v1.6.1](../../releases/tag/v1.6.1)** (released 2026-11-29).
+**Current version: [v1.6.2](../../releases/tag/v1.6.2)** (released 2026-11-30).
 
-**What's new in 1.6.1:** Compare starts with Original (pullautin) on the left and Changed on the right, the swap button exchanges the two layers, and a missing layer shows a short “isn't made yet” note instead of a blank grid. Tune's Vegetation slider moves the forest-density markers (not the canopy limit), Revert restores the sliders from when Tune opened or from the last Update, and the sliders sit in a reserved row so they no longer cover Generate DEM. At 1280 px, Tune shrinks to the gear icon instead of clipping; Compare dropdowns keep whole words such as “Analysis” and “Original”; and at 1024 px the canopy, interval and Extracted map data labels wrap instead of clipping mid-word. Vegetation can run from a DEM already in the folder, without making contours again. The bottom bar reaches 100% when a step finishes, and a failed .omap save no longer leaves the window looking frozen. Large LasGuide-generated images can be exported without hitting PIL's pixel cap; very large .omap backgrounds are downscaled. LasGuide is free for non-commercial use. Full list in the [release notes](../../releases/tag/v1.6.1).
+**What's new in 1.6.2:** In Expert, Start pauses after the LiDAR is prepared so you can tune the layers, then Make map writes the map. Vegetation has three density cuts (Runnable forest 405, Slow running 406, Walk 408, Fight 410) with Default, More runnable and Less runnable presets, a fixed legend that always shows the four words (two rows of two on a narrow panel), a Green opacity slider, and a line showing how much of the area is each class; dragging a cut redraws the map at once. Before an .omap is saved, a preview shows what Save writes and where; Cancel writes nothing. Projects are format 2: finished steps are not run again, File > Save overwrites and Save As asks. LasGuide is free for non-commercial use. Full list in the [release notes](../../releases/tag/v1.6.2).
 
 | Your computer | Download |
 |---|---|
