@@ -1,4 +1,4 @@
-# LasGuide: free desktop app that turns LiDAR into orienteering base maps
+# LasGuide: a desktop app that turns LiDAR into orienteering base maps
 
 LasGuide is free for personal, club, school and other non-commercial use under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0).
 
@@ -34,7 +34,7 @@ The map drawing is done by pullauta (Karttapullautin), a separate program under 
 
 ![Process options](docs/flow/03-process-options.png)
 
-**3 Run.** LiDAR analysis is the blue step while the file is prepared.
+**3 Run.** Press Start. Each step turns green with a tick when it's done.
 
 ![Run](docs/flow/04-run.png)
 
@@ -82,7 +82,7 @@ On first Start the app downloads the matching pullauta program automatically.
 
 ## Why does my computer warn me about this app?
 
-LasGuide is a free hobby project. Apple charges $99 a year and Windows code-signing services charge about $10 a month just to stamp an app as "checked", so I've chosen not to pay for that. The warning only means the app isn't signed, not that anything is wrong with it.
+LasGuide is a hobby project, free for non-commercial use. Apple charges $99 a year and Windows code-signing services charge about $10 a month just to stamp an app as "checked", so I've chosen not to pay for that. The warning only means the app isn't signed, not that anything is wrong with it.
 
 - **Mac:** the first time, right-click the app, choose **Open**, then **Open** again. On newer macOS, go to System Settings › Privacy & Security and click **Open Anyway**.
 - **Windows:** if SmartScreen appears, click **More info**, then **Run anyway**.
