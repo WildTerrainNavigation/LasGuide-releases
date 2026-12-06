@@ -82,7 +82,7 @@ On first Start the app downloads the matching pullauta program automatically.
 
 ## Why does my computer warn me about this app?
 
-LasGuide is a hobby project, free for non-commercial use. Apple charges $99 a year and Windows code-signing services charge about $10 a month just to stamp an app as "checked", so I've chosen not to pay for that. The warning only means the app isn't signed, not that anything is wrong with it.
+LasGuide is a professional project, free for non-commercial use. The installers aren't code-signed, so the first time you open LasGuide your computer may show a warning. It only means the app isn't signed, not that anything is wrong with it.
 
 - **Mac:** the first time, right-click the app, choose **Open**, then **Open** again. On newer macOS, go to System Settings › Privacy & Security and click **Open Anyway**.
 - **Windows:** if SmartScreen appears, click **More info**, then **Run anyway**.
