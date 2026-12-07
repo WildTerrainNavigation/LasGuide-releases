@@ -10,7 +10,7 @@ The map drawing is done by pullauta (Karttapullautin), a separate program under 
 
 ## Download
 
-**Current version: [v1.6.2](../../releases/tag/v1.6.2)** (released 2026-11-30).
+**Current version: [v1.6.3](../../releases/tag/v1.6.3)** (released 2026-12-07).
 
 | Your computer | Download |
 |---|---|
