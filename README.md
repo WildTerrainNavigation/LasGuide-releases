@@ -1,20 +1,16 @@
-# LasGuide – downloads
+# LasGuide: a desktop app that turns LiDAR into orienteering base maps
+
+LasGuide is free for personal, club, school and other non-commercial use under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0).
+
+The map drawing is done by pullauta (Karttapullautin), a separate program under the [GPL-3.0](https://github.com/karttapullautin/karttapullautin).
+
+![From a LiDAR file to an orienteering base map](docs/flow/flow.png)
+
+[![Downloads](https://img.shields.io/github/downloads/WildTerrainNavigation/LasGuide-releases/total?label=downloads&color=1a6b3c)](https://github.com/WildTerrainNavigation/LasGuide-releases/releases)
 
 ## Download
 
-- **Windows installer:** [LasGuide-Setup-x64.exe](https://github.com/WildTerrainNavigation/LasGuide-releases/releases/latest/download/LasGuide-Setup-x64.exe)
-- **Windows zip:** [LasGuide-windows-x64.zip](https://github.com/WildTerrainNavigation/LasGuide-releases/releases/latest/download/LasGuide-windows-x64.zip)
-- **Mac Apple Silicon:** [LasGuide-macos-arm64.dmg](https://github.com/WildTerrainNavigation/LasGuide-releases/releases/latest/download/LasGuide-macos-arm64.dmg)
-- **Mac Intel:** [LasGuide-macos-x86_64.dmg](https://github.com/WildTerrainNavigation/LasGuide-releases/releases/latest/download/LasGuide-macos-x86_64.dmg)
-- **Linux:** [LasGuide-linux-x86_64](https://github.com/WildTerrainNavigation/LasGuide-releases/releases/latest/download/LasGuide-linux-x86_64)
-
-LasGuide is a free desktop app for Karttapullautin (pullauta), the tool that turns LiDAR point clouds into orienteering maps. Find free LiDAR for your area (United States, Canada, Finland and Sweden) or add your own `.laz`/`.las` files, crop to the area you want, press Start, and the app prepares the data, runs pullauta and saves a map you can open in OpenOrienteering Mapper.
-
-This repository only hosts the ready-to-run downloads. Get them from the [Releases](../../releases/latest) page.
-
-**Current version: [v1.6.2](../../releases/tag/v1.6.2)** (released 2026-11-30).
-
-**What's new in 1.6.2:** In Expert, Start pauses after the LiDAR is prepared so you can tune the layers, then Make map writes the map. Vegetation has three density cuts (Runnable forest 405, Slow running 406, Walk 408, Fight 410) with Default, More runnable and Less runnable presets, a fixed legend that always shows the four words (two rows of two on a narrow panel), a Green opacity slider, and a line showing how much of the area is each class; dragging a cut redraws the map at once. Before an .omap is saved, a preview shows what Save writes and where; Cancel writes nothing. Projects are format 2: finished steps are not run again, File > Save overwrites and Save As asks. LasGuide is free for non-commercial use. Full list in the [release notes](../../releases/tag/v1.6.2).
+**Current version: [v1.6.3](../../releases/tag/v1.6.3)** (released 2026-12-07).
 
 | Your computer | Download |
 |---|---|
@@ -24,9 +20,41 @@ This repository only hosts the ready-to-run downloads. Get them from the [Releas
 | Mac with an Intel processor | [`LasGuide-macos-x86_64.dmg`](https://github.com/WildTerrainNavigation/LasGuide-releases/releases/latest/download/LasGuide-macos-x86_64.dmg) |
 | Linux x86_64 (Ubuntu 22.04+ / Debian 12+) | [`LasGuide-linux-x86_64`](https://github.com/WildTerrainNavigation/LasGuide-releases/releases/latest/download/LasGuide-linux-x86_64) |
 
-## What it does
+## How a map gets made
 
-![The main window: file list and settings on the left, a live map of the LiDAR tiles on the right](docs/main_window.png)
+**Start.** Open LasGuide and choose how you want to begin.
+
+![Start](docs/flow/01-start.png)
+
+**1 Load LiDAR.** Add a .laz file. The map shows the ground the points cover.
+
+![Load LiDAR](docs/flow/02-load-lidar.png)
+
+**2 Process options.** Pick the map type and what to build, such as a hillshade.
+
+![Process options](docs/flow/03-process-options.png)
+
+**3 Run.** Press Start. Each step turns green with a tick when it's done.
+
+![Run](docs/flow/04-run.png)
+
+**4 Layers.** Compare hillshade, vegetation and the other layers.
+
+![Layers](docs/flow/05-layers.png)
+
+**5 Tune.** Set how thick the forest is, and where the streams begin.
+
+![Tune](docs/flow/06-tune.png)
+
+**6 Map preview.** The finished base map sits on the ground you mapped.
+
+![Map preview](docs/flow/07-map-preview.png)
+
+**7 Make map.** Check the preview, then save the .omap for OpenOrienteering Mapper.
+
+![Make map](docs/flow/08-make-map.png)
+
+## What it does
 
 - **Find LiDAR:** draw your area on the map and the app lists the LiDAR that covers it: USGS in the US, NRCan in Canada and LidarBC in British Columbia. Where it can (⚡), it downloads only your area, fast. **Files › Download European LiDAR…** covers Finland and Sweden.
 - **Crop:** draw a box or a polygon, even before adding files, or use a park's outline plus a buffer. Only the points inside are used, and the map is blank outside your area and your data.
@@ -54,7 +82,7 @@ On first Start the app downloads the matching pullauta program automatically.
 
 ## Why does my computer warn me about this app?
 
-LasGuide is a free hobby project. Apple charges $99 a year and Windows code-signing services charge about $10 a month just to stamp an app as "checked", so I've chosen not to pay for that. The warning only means the app isn't signed, not that anything is wrong with it.
+LasGuide is a professional project, free for non-commercial use. The installers aren't code-signed, so the first time you open LasGuide your computer may show a warning. It only means the app isn't signed, not that anything is wrong with it.
 
 - **Mac:** the first time, right-click the app, choose **Open**, then **Open** again. On newer macOS, go to System Settings › Privacy & Security and click **Open Anyway**.
 - **Windows:** if SmartScreen appears, click **More info**, then **Run anyway**.
@@ -73,4 +101,8 @@ Free for personal, club, school and other non-commercial use under the [PolyForm
 
 pullauta (Karttapullautin) is a separate program under the GPL-3.0 ([source](https://github.com/karttapullautin/karttapullautin)).
 
-More help is in the [wiki](../../wiki).
+## Help
+
+[Help Guide](https://github.com/WildTerrainNavigation/LasGuide-releases/wiki/Getting-Started)
+
+[lasguide.app](https://lasguide.app)
