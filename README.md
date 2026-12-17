@@ -22,11 +22,11 @@ The map drawing is done by pullauta (Karttapullautin), a separate program under 
 | Mac with an Intel processor | [`LasGuide-macos-x86_64.dmg`](https://github.com/WildTerrainNavigation/LasGuide-releases/releases/latest/download/LasGuide-macos-x86_64.dmg) |
 | Linux x86_64 (Ubuntu 22.04+ / Debian 12+) | [`LasGuide-linux-x86_64`](https://github.com/WildTerrainNavigation/LasGuide-releases/releases/latest/download/LasGuide-linux-x86_64) |
 
-**LasGuide Android: [1.5.9](../../releases/tag/android-v1.5.9)** (released 2026-12-17). Free for non-commercial use.
+**LasGuide Android: [1.5.10](../../releases/tag/android-v1.5.10)** (released 2026-12-17). Free for non-commercial use.
 
 | Your phone | Download |
 |---|---|
-| Android 7 or later | [`LasGuide-Android.apk`](https://github.com/WildTerrainNavigation/LasGuide-releases/releases/download/android-v1.5.9/LasGuide-Android.apk) |
+| Android 7 or later | [`LasGuide-Android.apk`](https://github.com/WildTerrainNavigation/LasGuide-releases/releases/download/android-v1.5.10/LasGuide-Android.apk) |
 | Android preview | [Android view](https://lasguide-android-preview.pages.dev/) |
 | iPhone preview | [iPhone view](https://lasguide-android-preview.pages.dev/?device=iphone) |
 
