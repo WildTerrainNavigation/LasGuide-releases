@@ -2,6 +2,8 @@
 
 > **Known issues:** Known issues with 1.6.9 are being worked on. Thanks for your patience. We hope to have these resolved shortly.
 
+[LasGuide Android and web preview help (PDF)](https://github.com/WildTerrainNavigation/LasGuide-releases/releases/download/v1.6.9/LasGuide-Android-and-Web-Help.pdf)
+
 LasGuide is free for personal, club, school and other non-commercial use under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0).
 
 The map drawing is done by pullauta (Karttapullautin), a separate program under the [GPL-3.0](https://github.com/karttapullautin/karttapullautin).
