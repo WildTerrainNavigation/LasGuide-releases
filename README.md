@@ -6,8 +6,6 @@ LasGuide is free for personal, club, school and other non-commercial use under t
 
 The map drawing is done by pullauta (Karttapullautin), a separate program under the [GPL-3.0](https://github.com/karttapullautin/karttapullautin).
 
-![From a LiDAR file to an orienteering base map](docs/flow/flow.png)
-
 [![Downloads](https://img.shields.io/github/downloads/WildTerrainNavigation/LasGuide-releases/total?label=downloads&color=1a6b3c)](https://github.com/WildTerrainNavigation/LasGuide-releases/releases)
 
 ## Download
