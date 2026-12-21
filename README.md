@@ -122,3 +122,31 @@ pullauta (Karttapullautin) is a separate program under the GPL-3.0 ([source](htt
 [Help Guide](https://github.com/WildTerrainNavigation/LasGuide-releases/wiki/Getting-Started)
 
 [lasguide.app](https://lasguide.app)
+
+## LiDAR and MapAnt coverage maps
+
+[Full country and region tables on the LiDAR availability wiki](https://github.com/WildTerrainNavigation/LasGuide-releases/wiki/LiDAR-availability)
+
+**Worldwide**
+
+<a href="https://raw.githubusercontent.com/WildTerrainNavigation/LasGuide-releases/main/docs/images/world-lidar-lasguide.png"><img src="https://raw.githubusercontent.com/WildTerrainNavigation/LasGuide-releases/main/docs/images/world-lidar-lasguide.png" alt="World map of LiDAR and MapAnt coverage in LasGuide" width="720"></a>
+
+**Europe**
+
+<a href="https://raw.githubusercontent.com/WildTerrainNavigation/LasGuide-releases/main/docs/images/europe-lidar-lasguide.png"><img src="https://raw.githubusercontent.com/WildTerrainNavigation/LasGuide-releases/main/docs/images/europe-lidar-lasguide.png" alt="Map of Europe: LiDAR coverage and MapAnt projects in LasGuide" width="680"></a>
+
+**Germany**
+
+<a href="https://raw.githubusercontent.com/WildTerrainNavigation/LasGuide-releases/main/docs/images/germany-lidar-lasguide.png"><img src="https://raw.githubusercontent.com/WildTerrainNavigation/LasGuide-releases/main/docs/images/germany-lidar-lasguide.png" alt="Map of Germany: LiDAR coverage by state and MapAnt states in LasGuide" width="680"></a>
+
+**Canada**
+
+<a href="https://raw.githubusercontent.com/WildTerrainNavigation/LasGuide-releases/main/docs/images/canada-lidar-lasguide.png"><img src="https://raw.githubusercontent.com/WildTerrainNavigation/LasGuide-releases/main/docs/images/canada-lidar-lasguide.png" alt="Map of Canada: LiDAR coverage by province and territory in LasGuide" width="680"></a>
+
+**United States**
+
+<a href="https://raw.githubusercontent.com/WildTerrainNavigation/LasGuide-releases/main/docs/images/united-states-lidar-lasguide.png"><img src="https://raw.githubusercontent.com/WildTerrainNavigation/LasGuide-releases/main/docs/images/united-states-lidar-lasguide.png" alt="Map of the United States: LiDAR coverage by state in LasGuide" width="680"></a>
+
+**Italy**
+
+<a href="https://raw.githubusercontent.com/WildTerrainNavigation/LasGuide-releases/main/docs/images/italy-lidar-lasguide.png"><img src="https://raw.githubusercontent.com/WildTerrainNavigation/LasGuide-releases/main/docs/images/italy-lidar-lasguide.png" alt="Map of Italy: LiDAR official pages by region in LasGuide" width="680"></a>
