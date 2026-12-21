@@ -1,6 +1,6 @@
 # LasGuide: a desktop app that turns LiDAR into orienteering base maps, on and offline
 
-**Latest Help Guide (PDF):** [LasGuide-Help-Guide-latest.pdf](https://github.com/WildTerrainNavigation/LasGuide-releases/blob/main/docs/LasGuide-Help-Guide-latest.pdf) · [this version, 1.8.1](https://github.com/WildTerrainNavigation/LasGuide-releases/blob/main/docs/LasGuide-Help-Guide-1.8.1.pdf) · [older guides](https://github.com/WildTerrainNavigation/LasGuide-releases/tree/main/docs/archive) · **Wiki:** [LasGuide Wiki](https://github.com/WildTerrainNavigation/LasGuide-releases/wiki)
+**Latest Help Guide (PDF):** [LasGuide-Help-Guide-latest.pdf](https://github.com/WildTerrainNavigation/LasGuide-releases/blob/main/docs/LasGuide-Help-Guide-latest.pdf) · [this version, 1.8.1](https://github.com/WildTerrainNavigation/LasGuide-releases/blob/main/docs/LasGuide-Help-Guide-1.8.1.pdf) · [older guides](https://github.com/WildTerrainNavigation/LasGuide-releases/tree/main/docs/archive) · **Wiki:** [LasGuide Wiki](https://github.com/WildTerrainNavigation/LasGuide-releases/wiki) · [LiDAR & MapAnt coverage maps ↓](#lidar-and-mapant-coverage-maps)
 
 <img src="https://raw.githubusercontent.com/WildTerrainNavigation/LasGuide-releases/main/docs/images/naoc-table-cta.png" alt="See Will at the North American Orienteering Championships, December 27, 2026 – January 2, 2027, southern Arizona. Stop by the LasGuide table, bring your questions and see LasGuide in person." width="540">
 
