@@ -1,5 +1,11 @@
 # LasGuide: a desktop app that turns LiDAR into orienteering base maps
 
+**Latest Help Guide (PDF):** [LasGuide-Help-Guide-latest.pdf](https://github.com/WildTerrainNavigation/LasGuide-releases/blob/main/docs/LasGuide-Help-Guide-latest.pdf) · [this version, 1.8.1](https://github.com/WildTerrainNavigation/LasGuide-releases/blob/main/docs/LasGuide-Help-Guide-1.8.1.pdf) · [older guides](https://github.com/WildTerrainNavigation/LasGuide-releases/tree/main/docs/archive) · **Wiki:** [LasGuide Wiki](https://github.com/WildTerrainNavigation/LasGuide-releases/wiki)
+
+<a href="https://github.com/WildTerrainNavigation/LasGuide-releases/wiki/Finding-LiDAR"><img src="https://raw.githubusercontent.com/WildTerrainNavigation/LasGuide-releases/main/docs/images/lidar-coverage-small.png" alt="World map of LiDAR and MapAnt coverage in LasGuide" width="480"></a>
+
+<img src="https://raw.githubusercontent.com/WildTerrainNavigation/LasGuide-releases/main/docs/images/naoc-table-cta.png" alt="See Will at the North American Orienteering Championships, December 27, 2026 – January 2, 2027, southern Arizona. Stop by the LasGuide table, bring your questions and see LasGuide in person." width="540">
+
 [LasGuide Android and web preview help (PDF)](https://github.com/WildTerrainNavigation/LasGuide-releases/releases/download/v1.6.9/LasGuide-Android-and-Web-Help.pdf)
 
 LasGuide is free for personal, club, school and other non-commercial use under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0).
