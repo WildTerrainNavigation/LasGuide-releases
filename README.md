@@ -16,7 +16,7 @@ The map drawing is done by pullauta (Karttapullautin), a separate program under 
 
 ## Download
 
-**Current version: [v1.8.2](../../releases/tag/v1.8.2)** (released 2026-12-21).
+**Current version: [v1.8.3](../../releases/tag/v1.8.3)** (released 2026-12-23).
 
 | Your computer | Download |
 |---|---|
